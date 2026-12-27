@@ -2,10 +2,19 @@
 function Navbar({ darkMode, toggleTheme }) {
   return (
     <nav className="flex items-center justify-between px-8 py-5">
+
       {/* Logo */}
-      <h1 className="text-2xl font-bold tracking-tight">
-        Share<span className="text-blue-600">Here</span>
-      </h1>
+      <div className="group flex cursor-pointer items-center gap-3">
+        <img
+          src="/favicon.svg"
+          alt="ShareHere Logo"
+          className="h-10 w-10 rounded-xl transition duration-300 group-hover:scale-110 group-hover:rotate-3"
+        />
+
+        <h1 className="text-xl font-semibold tracking-wide transition-colors duration-300 group-hover:text-blue-600">
+          Share<span className="font-medium text-blue-600">Here</span>
+        </h1>
+      </div>
 
       {/* Navigation Actions */}
       <div className="flex items-center gap-3">
@@ -40,4 +49,3 @@ function Navbar({ darkMode, toggleTheme }) {
 }
 
 export default Navbar
-    
